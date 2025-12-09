@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>National Digital Services Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Unified portal for Indian government digital services and citizen support." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="top-bar" aria-label="Accessibility and language options">
+      <div class="container top-bar-inner">
+        <div class="accessibility-controls" aria-label="Accessibility controls">
+          <button id="font-decrease" type="button" aria-label="Decrease font size">A-</button>
+          <button id="font-normal" type="button" aria-label="Reset font size">A</button>
+          <button id="font-increase" type="button" aria-label="Increase font size">A+</button>
+
+          <button
+            id="dark-mode-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Toggle Dark Mode"
+          >
+            Dark mode
+          </button>
+          <button
+            id="high-contrast-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Toggle High Contrast Mode"
+          >
+            High contrast
+          </button>
+        </div>
+
+        <div class="language-toggle" role="group" aria-label="Language selection">
+          <button id="lang-en" type="button" aria-pressed="true">English</button>
+          <button id="lang-hi" type="button" aria-pressed="false" lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container main-header">
+      <div class="logo-container">
+        <img
+          src="logo.png"
+          alt="National Digital Services Portal logo"
+          class="logo"
+        />
+        <div>
+          <p class="site-title">National Digital Services Portal</p>
+          <p class="site-subtitle">Government of India</p>
+        </div>
+      </div>
+
+      <form class="search-container" role="search" aria-label="Site search">
+        <label for="site-search" class="visually-hidden">Search this portal</label>
+        <input
+          id="site-search"
+          name="q"
+          type="search"
+          placeholder="Search for a service"
+          aria-label="Search for a service" 
+        />
+        <button type="submit" aria-label="Submit Search">Search</button>
+      </form>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="#latest-updates">Updates</a></li>
+          <li><a href="#citizen-corner">Citizen corner</a></li>
+          <li><a href="#contact-us">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div>
+        <h1 id="hero-heading">Your gateway to government services</h1>
+        <p>
+          Access passport, tax, health, and social welfare services securely from one trusted portal.
+        </p>
+        <a class="btn-primary" href="services.html">View all services</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="quick-links-heading">
+      <h2 id="quick-links-heading">Popular services</h2>
+      <div class="card-container" role="list">
+        <article class="card" role="listitem">
+          <h3>Passport services</h3>
+          <p>Apply for a new passport, renew an existing one, or track your application.</p>
+          <a href="services.html#passport" class="card-link" aria-label="Open passport services page">Open passport services</a>
+        </article>
+
+        <article class="card" role="listitem">
+          <h3>Income tax</h3>
+          <p>File income tax returns, view refund status, and check important deadlines.</p>
+          <a href="services.html#incometax" class="card-link" aria-label="Open income tax services page">Open income tax services</a>
+        </article>
+
+        <article class="card" role="listitem">
+          <h3>Health services</h3>
+          <p>Explore health insurance schemes, hospitals, and other medical facilities.</p>
+          <a href="services.html#health" class="card-link" aria-label="Open health services page">Open health services</a>
+        </article>
+
+        <article class="card" role="listitem">
+          <h3>Education</h3>
+          <p>Find scholarships, education loans, and information on institutions.</p>
+          <a href="services.html#education" class="card-link" aria-label="Open education services page">Open education services</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="latest-updates" aria-labelledby="updates-heading">
+      <h2 id="updates-heading">Latest updates</h2>
+      <div class="updates-container" role="list">
+        <article class="update-item" role="listitem">
+          <span class="update-date">01 Dec 2025</span>
+          <h3>Unified citizen login launched</h3>
+          <p>
+            Citizens can now access all government services through a single sign-on on this portal.
+          </p>
+          <a href="#" aria-label="Read more about unified login">Read more about unified login</a>
+        </article>
+
+        <article class="update-item" role="listitem">
+          <span class="update-date">25 Nov 2025</span>
+          <h3>Healthcare eligibility expanded</h3>
+          <p>
+            Eligibility criteria have been updated to extend coverage to more low-income families.
+          </p>
+          <a href="#" aria-label="Read more about healthcare changes">Read more about healthcare changes</a>
+        </article>
+
+        <article class="update-item" role="listitem">
+          <span class="update-date">10 Nov 2025</span>
+          <h3>Farmer benefit enhancements</h3>
+          <p>
+            Additional benefits are now available to farmers under the PM Kisan scheme.
+          </p>
+          <a href="#" aria-label="Read more about farmer benefits">Read more about farmer benefits</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="citizen-corner" aria-labelledby="citizen-heading">
+      <h2 id="citizen-heading">Citizen support and help</h2>
+
+      <div class="tabs" aria-label="Support options">
+        <div
+          class="tab-list"
+          role="tablist"
+          aria-orientation="horizontal"
+        >
+          <button
+            type="button"
+            role="tab"
+            id="tab-grievance"
+            aria-selected="true"
+            aria-controls="panel-grievance"
+            tabindex="0"
+          >
+            Submit grievance
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-track"
+            aria-selected="false"
+            aria-controls="panel-track"
+            tabindex="-1"
+          >
+            Track grievance
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-faq"
+            aria-selected="false"
+            aria-controls="panel-faq"
+            tabindex="-1"
+          >
+            FAQs
+          </button>
+        </div>
+
+        <section
+          id="panel-grievance"
+          role="tabpanel"
+          aria-labelledby="tab-grievance"
+        >
+          <h3>Submit a grievance</h3>
+          <p>Use this form to send complaints or suggestions to the relevant department.</p>
+
+          <form id="grievance-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full name<span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-label="Full name" aria-describedby="name-error" />
+              <p id="name-error" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email address<span aria-hidden="true">*</span></label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                aria-label="Email address"
+                aria-describedby="email-error"
+              />
+              <p id="email-error" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Mobile number<span aria-hidden="true">*</span></label>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                pattern="[0-9]{10}"
+                title="Please enter a 10-digit mobile number"
+                autocomplete="tel"
+                required
+                aria-label="Mobile number"
+                aria-describedby="phone-error"
+              />
+              <p id="phone-error" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="department">Department<span aria-hidden="true">*</span></label>
+              <select id="department" name="department" required aria-label="Department" aria-describedby="department-error">
+                <option value="">Select a department</option>
+                <option value="passport">Passport</option>
+                <option value="tax">Income Tax</option>
+                <option value="health">Health</option>
+                <option value="education">Education</option>
+              </select>
+              <p id="department-error" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject<span aria-hidden="true">*</span></label>
+              <input id="subject" name="subject" type="text" required aria-label="Subject" aria-describedby="subject-error" />
+              <p id="subject-error" class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="description">Grievance details<span aria-hidden="true">*</span></label>
+              <textarea
+                id="description"
+                name="description"
+                rows="4"
+                required
+                aria-label="Grievance details"
+                aria-describedby="description-error"
+              ></textarea>
+              <p id="description-error" class="error-message"></p>
+            </div>
+
+            <button type="submit" class="btn-primary">Submit grievance</button>
+          </form>
+        </section>
+
+        <section
+          id="panel-track"
+          role="tabpanel"
+          aria-labelledby="tab-track"
+          hidden
+        >
+          <h3>Track your grievance</h3>
+          <p>Enter your grievance ID to see the latest status.</p>
+
+          <form id="track-form" novalidate>
+            <div class="form-group">
+              <label for="grievance-id">Grievance ID<span aria-hidden="true">*</span></label>
+              <input id="grievance-id" type="text" required aria-label="Grievance ID" aria-describedby="grievance-id-error" />
+              <p id="grievance-id-error" class="error-message"></p>
+            </div>
+            <button type="submit" class="btn-primary">Track status</button>
+          </form>
+
+          <div id="grievance-status" class="status-card" hidden aria-live="polite">
+            <h4>Grievance details</h4>
+            <p><strong>ID:</strong> <span id="status-id"></span></p>
+            <p><strong>Department:</strong> <span id="status-department"></span></p>
+            <p><strong>Current status:</strong> <span id="status-current"></span></p>
+            <p><strong>Last updated:</strong> <span id="status-updated"></span></p>
+            <p><strong>Remarks:</strong> <span id="status-remarks"></span></p>
+          </div>
+        </section>
+
+        <section
+          id="panel-faq"
+          role="tabpanel"
+          aria-labelledby="tab-faq"
+          hidden
+        >
+          <h3>Frequently asked questions</h3>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq1"
+              >
+                How do I create an account?
+              </button>
+              <div id="faq1" class="faq-answer" hidden>
+                <p>
+                  Use the “Sign up” link on the top-right of the page and follow the steps with your mobile number and email.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq2"
+              >
+                Is this portal secure?
+              </button>
+              <div id="faq2" class="faq-answer" hidden>
+                <p>
+                  The portal uses encrypted connections and follows national cyber security standards.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact-us">
+    <div class="container footer-content">
+      <section class="footer-section" aria-label="Contact information">
+        <h2 class="footer-heading">Contact</h2>
+        <p>National Digital Services Portal</p>
+        <p>Email: support@gov.example.in</p>
+        <p>Phone: 1800-000-000</p>
+      </section>
+
+      <section class="footer-section" aria-label="Quick links">
+        <h2 class="footer-heading">Quick links</h2>
+        <ul>
+          <li><a href="services.html">All services</a></li>
+          <li><a href="#citizen-corner">Citizen corner</a></li>
+          <li><a href="#latest-updates">Latest updates</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-section" aria-label="Legal and policy">
+        <h2 class="footer-heading">Legal</h2>
+        <ul>
+          <li><a href="#">Terms of use</a></li>
+          <li><a href="#">Privacy policy</a></li>
+          <li><a href="#">Accessibility statement</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2025 National Digital Services Portal</p>
+      <nav aria-label="Footer navigation">
+        <a href="#">Help</a>
+        <a href="#">Feedback</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

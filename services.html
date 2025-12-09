@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Services - National Digital Services Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Browse passport, tax, health, and business services available on the national digital portal." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="top-bar" aria-label="Accessibility and language options">
+      <div class="container top-bar-inner">
+        <div class="accessibility-controls" aria-label="Accessibility controls">
+          <span class="visually-hidden" id="text-size-label-s">Text size controls</span>
+          <button id="font-decrease" type="button" aria-labelledby="text-size-label-s">A-</button>
+          <button id="font-normal" type="button" aria-labelledby="text-size-label-s">A</button>
+          <button id="font-increase" type="button" aria-labelledby="text-size-label-s">A+</button>
+
+          <span class="visually-hidden" id="theme-controls-label-s">Theme controls</span>
+          <button
+            id="dark-mode-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-labelledby="theme-controls-label-s"
+          >
+            Dark mode
+          </button>
+          <button
+            id="high-contrast-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-labelledby="theme-controls-label-s"
+          >
+            High contrast
+          </button>
+        </div>
+
+        <div class="language-toggle" role="group" aria-label="Language selection">
+          <button id="lang-en" type="button" aria-pressed="true">English</button>
+          <button id="lang-hi" type="button" aria-pressed="false" lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container main-header">
+      <div class="logo-container">
+        <img
+          src="logo.png"
+          alt="National Digital Services Portal logo"
+          class="logo"
+        />
+        <div>
+          <p class="site-title">National Digital Services Portal</p>
+          <p class="site-subtitle">Government of India</p>
+        </div>
+      </div>
+
+      <form class="search-container" role="search" aria-label="Site search">
+        <label for="site-search-services" class="visually-hidden">Search this portal</label>
+        <input
+          id="site-search-services"
+          name="q"
+          type="search"
+          placeholder="Search for a service"
+          aria-label="Search for a service"
+        />
+        <button type="submit">Search</button>
+      </form>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+          <li><a href="index.html#latest-updates">Updates</a></li>
+          <li><a href="index.html#citizen-corner">Citizen corner</a></li>
+          <li><a href="index.html#contact-us">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+    <header class="page-header">
+      <h1>All online services</h1>
+      <p>Browse services by category and choose the option that matches your requirement.</p>
+    </header>
+
+    <section id="passport" aria-labelledby="passport-heading">
+      <h2 id="passport-heading">Passport services</h2>
+      <div class="service-list">
+        <article class="service-card">
+          <h3>Apply for new passport</h3>
+          <p>Submit a new passport application online and book an appointment.</p>
+          <a href="#" class="btn-link" aria-label="Apply for a new passport">Apply now</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Renew passport</h3>
+          <p>Renew an expired or expiring passport through quick online steps.</p>
+          <a href="#" class="btn-link" aria-label="Renew passport now">Renew now</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Track passport status</h3>
+          <p>Check the real-time status of your passport application.</p>
+          <a href="#" class="btn-link" aria-label="Track passport status">Track status</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="incometax" aria-labelledby="tax-heading">
+      <h2 id="tax-heading">Income tax services</h2>
+      <div class="service-list">
+        <article class="service-card">
+          <h3>File income tax return</h3>
+          <p>File your income tax return online for the relevant assessment year.</p>
+          <a href="#" class="btn-link" aria-label="File income tax return">File now</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Check refund status</h3>
+          <p>View the status of your income tax refund after filing your return.</p>
+          <a href="#" class="btn-link" aria-label="Check tax refund status">Check refund</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Calculate tax</h3>
+          <p>Use the tax calculator to estimate your tax liability.</p>
+          <a href="#" class="btn-link" aria-label="Open tax calculator">Calculate tax</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="health" aria-labelledby="health-heading">
+      <h2 id="health-heading">Health services</h2>
+      <div class="service-list">
+        <article class="service-card">
+          <h3>Health insurance schemes</h3>
+          <p>View details of government health insurance and eligibility criteria.</p>
+          <a href="#" class="btn-link" aria-label="View health schemes">View schemes</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Hospital directory</h3>
+          <p>Search empanelled hospitals under various government schemes.</p>
+          <a href="#" class="btn-link" aria-label="Search for hospitals">Search hospitals</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education services</h2>
+      <div class="service-list">
+        <article class="service-card">
+          <h3>Scholarships</h3>
+          <p>Find and apply for central and state government scholarships.</p>
+          <a href="#" class="btn-link" aria-label="Explore scholarships">Explore scholarships</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Education loans</h3>
+          <p>Check eligibility and apply for subsidised education loans.</p>
+          <a href="#" class="btn-link" aria-label="View education loan options">View loan options</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <section class="footer-section" aria-label="Contact information">
+        <h2 class="footer-heading">Contact</h2>
+        <p>National Digital Services Portal</p>
+        <p>Email: support@gov.example.in</p>
+        <p>Phone: 1800-000-000</p>
+      </section>
+
+      <section class="footer-section" aria-label="Quick links">
+        <h2 class="footer-heading">Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#passport">Passport services</a></li>
+          <li><a href="#incometax">Income tax services</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-section" aria-label="Legal and policy">
+        <h2 class="footer-heading">Legal</h2>
+        <ul>
+          <li><a href="#">Terms of use</a></li>
+          <li><a href="#">Privacy policy</a></li>
+          <li><a href="#">Accessibility statement</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2025 National Digital Services Portal</p>
+      <nav aria-label="Footer navigation">
+        <a href="#">Help</a>
+        <a href="#">Feedback</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
